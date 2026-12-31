@@ -1,13 +1,16 @@
 <div align="center">👋 Hi, I'm Aditya Kumar
 B.Tech CSE Student | Aspiring Software Engineer | AI & Data Analytics Enthusiast
 <p>
-  <a href="mailto:adityakumar933046@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  <a href="https://github.com/adityakumar933046-art">
+    <img src="https://img.shields.io/badge/GitHub-Aditya%20Kumar-181717?style=for-the-badge&logo=github" alt="GitHub">
   </a>
   <a href="https://www.linkedin.com/in/aditya-kumar-82a9a8372">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-</p></div>🚀 About Me
+  <a href="mailto:adityakumar933046@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+</p></div>🌟 About Me
 I'm a Computer Science undergraduate at Sitare University, passionate about building useful applications, solving problems through code, and exploring emerging technologies.
 - 🎓 B.Tech in Computer Science & Engineering (2025–2029)
 - 🤖 Interested in Artificial Intelligence, Generative AI, Backend Development, and Data Analytics
@@ -18,45 +21,53 @@ I'm a Computer Science undergraduate at Sitare University, passionate about buil
 - 💼 Open to internship opportunities
 🛠️ Tech Stack
 <div align="center"><table>
-  <tr><th colspan="4">Programming Languages</th></tr>
+  <tr>
+    <th colspan="3">Programming Languages</th>
+  </tr>
   <tr>
     <td align="center"><img src="https://skillicons.dev/icons?i=python" height="48" alt="Python"><br><strong>Python</strong></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=java" height="48" alt="Java"><br><strong>Java</strong></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=mysql" height="48" alt="SQL"><br><strong>SQL</strong></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=js" height="48" alt="JavaScript"><br><strong>JavaScript</strong></td>
   </tr>
-  <tr><th colspan="4">Web Development</th></tr>
+  <tr>
+    <th colspan="3">Web Development</th>
+  </tr>
   <tr>
     <td align="center"><img src="https://skillicons.dev/icons?i=django" height="48" alt="Django"><br><strong>Django</strong></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=html" height="48" alt="HTML5"><br><strong>HTML5</strong></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=css" height="48" alt="CSS3"><br><strong>CSS3</strong></td>
-    <td align="center">⚙️<br><strong>Backend</strong></td>
   </tr>
-  <tr><th colspan="4">Databases & APIs</th></tr>
+  <tr>
+    <th colspan="3">Databases</th>
+  </tr>
   <tr>
     <td align="center"><img src="https://skillicons.dev/icons?i=mongodb" height="48" alt="MongoDB"><br><strong>MongoDB</strong></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=mysql" height="48" alt="MySQL"><br><strong>MySQL</strong></td>
     <td align="center">🗃️<br><strong>SQLite</strong></td>
-    <td align="center">🔌<br><strong>REST APIs</strong></td>
   </tr>
-  <tr><th colspan="4">Libraries, AI & Data Analytics</th></tr>
+  <tr>
+    <th colspan="3">Libraries & Data Analytics</th>
+  </tr>
   <tr>
     <td align="center"><img src="https://skillicons.dev/icons?i=numpy" height="48" alt="NumPy"><br><strong>NumPy</strong></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=pandas" height="48" alt="Pandas"><br><strong>Pandas</strong></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=matplotlib" height="48" alt="Matplotlib"><br><strong>Matplotlib</strong></td>
-    <td align="center"><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" height="48" alt="Power BI"><br><strong>Power BI</strong></td>
+  </tr>
+  <tr>
+    <th colspan="3">AI, GenAI & Business Intelligence</th>
   </tr>
   <tr>
     <td align="center">🤖<br><strong>Artificial Intelligence</strong></td>
     <td align="center">✨<br><strong>Generative AI</strong></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=git" height="48" alt="Git"><br><strong>Git</strong></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub"><br><strong>GitHub</strong></td>
+    <td align="center"><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" height="48" alt="Power BI"><br><strong>Power BI</strong></td>
   </tr>
   <tr>
+    <th colspan="3">Tools</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=git" height="48" alt="Git"><br><strong>Git</strong></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub"><br><strong>GitHub</strong></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=vscode" height="48" alt="VS Code"><br><strong>VS Code</strong></td>
-    <td align="center">🧠<br><strong>System Design</strong></td>
-    <td align="center">📊<br><strong>Data Analytics</strong></td>
-    <td align="center">🧩<br><strong>DSA</strong></td>
   </tr>
 </table></div>🧠 Areas of Interest
 🤖 Artificial Intelligence & GenAI	📊 Data Analytics & BI	💻 Software Development
@@ -75,6 +86,7 @@ Exploring AI applications	Data Visualization	Web Development
 🚀 Projects
 🏫 AI College Campus Management System
 March 2026 – August 2026
+
 GitHub Repository
 
 Developed an AI-enabled Django campus platform to help users perform academic and administrative tasks through one system.
@@ -83,6 +95,7 @@ Developed an AI-enabled Django campus platform to help users perform academic an
 Tools: Python · Django · HTML5 · CSS3 · SQLite · Git · GitHub
 🛡️ Q-SHIELD – Quantum-Inspired Threat Detection
 August 2026 – September 2026
+
 GitHub Repository
 
 Developed a quantum-inspired platform for detecting forgery, manipulation, and threats in digitally signed documents.
