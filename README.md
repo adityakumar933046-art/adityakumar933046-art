@@ -1,4 +1,4 @@
-<div align="center"><div align="center">👋 Hi, I'm Aditya Kumar
+<div align="center">👋 Hi, I'm Aditya Kumar
 B.Tech CSE Student | Aspiring Software Engineer | AI & Data Analytics Enthusiast
 <p>
   <a href="mailto:adityakumar933046@gmail.com">
@@ -16,7 +16,8 @@ I'm a Computer Science undergraduate at Sitare University, passionate about buil
 - 🏅 State Mathematics Olympiad Winner
 - 📈 Global Rank 1400 in CodeChef Programming Contest
 - 💼 Open to internship opportunities
-<h2>🛠️ Tech Stack</h2><div align="center"><table>
+🛠️ Tech Stack
+<div align="center"><table>
   <tr><th colspan="4">Programming Languages</th></tr>
   <tr>
     <td align="center"><img src="https://skillicons.dev/icons?i=python" height="48" alt="Python"><br><strong>Python</strong></td>
@@ -29,9 +30,9 @@ I'm a Computer Science undergraduate at Sitare University, passionate about buil
     <td align="center"><img src="https://skillicons.dev/icons?i=django" height="48" alt="Django"><br><strong>Django</strong></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=html" height="48" alt="HTML5"><br><strong>HTML5</strong></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=css" height="48" alt="CSS3"><br><strong>CSS3</strong></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=python" height="48" alt="Python"><br><strong>Python</strong></td>
+    <td align="center">⚙️<br><strong>Backend</strong></td>
   </tr>
-  <tr><th colspan="4">Databases</th></tr>
+  <tr><th colspan="4">Databases & APIs</th></tr>
   <tr>
     <td align="center"><img src="https://skillicons.dev/icons?i=mongodb" height="48" alt="MongoDB"><br><strong>MongoDB</strong></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=mysql" height="48" alt="MySQL"><br><strong>MySQL</strong></td>
@@ -73,20 +74,22 @@ Exploring AI applications	Data Visualization	Web Development
 - Power BI
 🚀 Projects
 🏫 AI College Campus Management System
-March 2026 – August 2026 · GitHub Repository
+March 2026 – August 2026
+GitHub Repository
 
 Developed an AI-enabled Django campus platform to help users perform academic and administrative tasks through one system.
 - Implemented modules for students, teachers, courses, departments, attendance, assignments, examinations, results, leaves, notes, announcements, and timetable.
 - Enabled users to retrieve and query information from large volumes of campus data.
-Tools: Python Django HTML5 CSS3 SQLite Git GitHub
+Tools: Python · Django · HTML5 · CSS3 · SQLite · Git · GitHub
 🛡️ Q-SHIELD – Quantum-Inspired Threat Detection
-August 2026 – September 2026 · GitHub Repository
+August 2026 – September 2026
+GitHub Repository
 
 Developed a quantum-inspired platform for detecting forgery, manipulation, and threats in digitally signed documents.
 - Implemented quantum-inspired analysis using quantum states, Bell-state entanglement, Pauli operations, and projective measurements.
 - Applied statistical analysis using mismatch rate, Total Variation Distance, Chi-Square analysis, fidelity, and disturbance metrics.
 - Designed deterministic threat classification and risk scoring from LOW to CRITICAL for potential attacks and signature manipulation.
-Tools: Python REST APIs Git GitHub
+Tools: Python · REST APIs · Git · GitHub
 🎯 Current Goals
 - Solve 500+ DSA problems.
 - Strengthen backend development skills.
