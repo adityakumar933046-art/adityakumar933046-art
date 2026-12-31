@@ -57,19 +57,22 @@ I'm a Computer Science undergraduate at Sitare University, passionate about buil
     <td align="center">📊<br><strong>Data Analytics</strong></td>
     <td align="center">🧩<br><strong>DSA</strong></td>
   </tr>
-</table></div><h2>🧠 Areas of Interest</h2>🤖 Artificial Intelligence & GenAI	📊 Data Analytics & BI	💻 Software Development
+</table></div>🧠 Areas of Interest
+🤖 Artificial Intelligence & GenAI	📊 Data Analytics & BI	💻 Software Development
 Artificial Intelligence	Data Cleaning	Backend Development
 Generative AI	Exploratory Data Analysis (EDA)	Django
 Exploring AI applications	Data Visualization	Web Development
 	Power BI	Problem Solving
-<h2>📊 Data Analytics Skills</h2>- Data Cleaning and Preprocessing
+📊 Data Analytics Skills
+- Data Cleaning and Preprocessing
 - Exploratory Data Analysis (EDA)
 - Data Visualization
 - Python for Data Analytics
 - Pandas and NumPy
 - SQL and MySQL
 - Power BI
-<h2>🚀 Projects</h2>🏫 AI College Campus Management System
+🚀 Projects
+🏫 AI College Campus Management System
 March 2026 – August 2026 · GitHub Repository
 
 Developed an AI-enabled Django campus platform to help users perform academic and administrative tasks through one system.
@@ -84,17 +87,20 @@ Developed a quantum-inspired platform for detecting forgery, manipulation, and t
 - Applied statistical analysis using mismatch rate, Total Variation Distance, Chi-Square analysis, fidelity, and disturbance metrics.
 - Designed deterministic threat classification and risk scoring from LOW to CRITICAL for potential attacks and signature manipulation.
 Tools: Python REST APIs Git GitHub
-<h2>🎯 Current Goals</h2>- Solve 500+ DSA problems.
+🎯 Current Goals
+- Solve 500+ DSA problems.
 - Strengthen backend development skills.
 - Explore Artificial Intelligence and Generative AI.
 - Improve data analytics and Power BI skills.
 - Build practical, real-world projects.
 - Secure a Software Engineering internship.
-<h2>🏆 Achievements</h2>- 🏆 NTSE Qualified
+🏆 Achievements
+- 🏆 NTSE Qualified
 - 🏅 State Mathematics Olympiad Winner
 - 📈 Global Rank 1400 in CodeChef Programming Contest
 - 🎓 Sitare Foundation Scholar
-<h2>🤝 Connect With Me</h2><div align="center"><a href="mailto:adityakumar933046@gmail.com">
+📫 Connect With Me
+<div align="center"><a href="mailto:adityakumar933046@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-adityakumar933046%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
 </a>
 <a href="https://www.linkedin.com/in/aditya-kumar-82a9a8372">
