@@ -69,7 +69,7 @@ I'm a Computer Science undergraduate at Sitare University, passionate about buil
     <td align="center"><img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub"><br><strong>GitHub</strong></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=vscode" height="48" alt="VS Code"><br><strong>VS Code</strong></td>
   </tr>
-</table></div>🧠 Areas of Interest
+🧠 Areas of Interest
 🤖 Artificial Intelligence & GenAI	📊 Data Analytics & BI	💻 Software Development
 Artificial Intelligence	Data Cleaning	Backend Development
 Generative AI	Exploratory Data Analysis (EDA)	Django
@@ -87,22 +87,28 @@ Exploring AI applications	Data Visualization	Web Development
 🏫 AI College Campus Management System
 March 2026 – August 2026
 
-GitHub Repository
+🔗 GitHub Repository
 
 Developed an AI-enabled Django campus platform to help users perform academic and administrative tasks through one system.
+
+Key Features:
 - Implemented modules for students, teachers, courses, departments, attendance, assignments, examinations, results, leaves, notes, announcements, and timetable.
 - Enabled users to retrieve and query information from large volumes of campus data.
-Tools: Python · Django · HTML5 · CSS3 · SQLite · Git · GitHub
+Tools & Technologies:
+Python · Django · HTML5 · CSS3 · SQLite · Git · GitHub
 🛡️ Q-SHIELD – Quantum-Inspired Threat Detection
 August 2026 – September 2026
 
-GitHub Repository
+🔗 GitHub Repository
 
 Developed a quantum-inspired platform for detecting forgery, manipulation, and threats in digitally signed documents.
+
+Key Features:
 - Implemented quantum-inspired analysis using quantum states, Bell-state entanglement, Pauli operations, and projective measurements.
 - Applied statistical analysis using mismatch rate, Total Variation Distance, Chi-Square analysis, fidelity, and disturbance metrics.
 - Designed deterministic threat classification and risk scoring from LOW to CRITICAL for potential attacks and signature manipulation.
-Tools: Python · REST APIs · Git · GitHub
+Tools & Technologies:
+Python · REST APIs · Git · GitHub
 🎯 Current Goals
 - Solve 500+ DSA problems.
 - Strengthen backend development skills.
@@ -119,8 +125,12 @@ Tools: Python · REST APIs · Git · GitHub
 <div align="center"><a href="mailto:adityakumar933046@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-adityakumar933046%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
 </a>
+&nbsp;
 <a href="https://www.linkedin.com/in/aditya-kumar-82a9a8372">
   <img src="https://img.shields.io/badge/LinkedIn-Aditya%20Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>📍 Lucknow, India
+</a>
+
+
+📍 Lucknow, India
 </div><div align="center">💡 “First, solve the problem. Then, write the code.”
 </div>
